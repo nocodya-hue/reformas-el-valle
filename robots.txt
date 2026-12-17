@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://nocodya-hue.github.io/reformas-el-valle/sitemap.xml
